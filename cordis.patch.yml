@@ -1,0 +1,6 @@
+# GĐ1 dự án memory (SPEC v2 §14). Chỉ thêm plugin; không đụng hàng nào khác.
+# Lưu ý đường dẫn: repo memory ở ~/.dsh/memory, index ở ~/.dsh/storages/ (ngoài sync,
+# một owner một path — bài học GĐ0). Mặc định hardcode theo spec vì chưa khai Config.
+- insert:
+    - id: dsh-memory
+      name: 'dsh-memory'

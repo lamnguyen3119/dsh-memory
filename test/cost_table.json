@@ -1,0 +1,9 @@
+{
+  "ensureFresh": { "recordsCalls": 1 },
+  "unchanged": { "rebuilt": 0 },
+  "verifyUnchanged": { "rebuilt": 0, "verified": 1 },
+  "verifyCorrupt": { "rebuilt": 1, "mismatch": 1 },
+  "rebuildIndexedPerRecord": 1,
+  "rebuildBudgetMs": 1000,
+  "note": "15/11 — cost contract học từ Omnigraph cost_table.txt: đổi số đếm phải cập nhật bảng này và giải thích trong commit. Đo hành vi thật (số lần gọi records(), cờ rebuilt/verified), không spy nội bộ."
+}
